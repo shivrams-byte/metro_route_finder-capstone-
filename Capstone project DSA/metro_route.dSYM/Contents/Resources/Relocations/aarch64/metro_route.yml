@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/shivram/Documents/Capstone project DSA/metro_route'
+relocations:     []
+...
